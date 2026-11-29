@@ -13,7 +13,7 @@ TOTAL_ACCOUNTS = 5_000
 WHALE_ACCOUNT_COUNT = 5          # 0.1% of accounts hold 80% of volume (Pareto skew for Layer 2)
 TOTAL_ENTRIES = 5_000_000        # 5M entries x 2 lines = 10,000,000 ledger rows
 BATCH_SIZE = 250_000             # 250K entries (500K lines) per atomic transaction
-
+14_000_000
 START_TIME = datetime(2026, 10, 1, 0, 0, 0, tzinfo=timezone.utc)
 SPAN_SECONDS = 60 * 86400        # Spans Oct 1, 2026 -> Nov 30, 2026 (hits both partitions)
 
