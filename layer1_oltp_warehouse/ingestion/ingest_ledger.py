@@ -8,7 +8,7 @@ from decimal import Decimal
 import asyncpg
 
 DB_DSN = "postgresql://ledger_admin:ledger_secret_pass@localhost:5432/core_ledger"
-
+7_000_000
 TOTAL_ACCOUNTS = 5_000
 WHALE_ACCOUNT_COUNT = 5          # 0.1% of accounts hold 80% of volume (Pareto skew for Layer 2)
 TOTAL_ENTRIES = 5_000_000        # 5M entries x 2 lines = 10,000,000 ledger rows
