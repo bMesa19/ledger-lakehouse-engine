@@ -1,6 +1,3 @@
-
-
-#yml
 ledger_warehouse:
   target: dev
   outputs:
