@@ -1,3 +1,4 @@
+-- ledger warehourse
 ledger_warehouse:
   target: dev
   outputs:
