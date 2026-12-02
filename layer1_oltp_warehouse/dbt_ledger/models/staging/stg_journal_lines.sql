@@ -1,4 +1,4 @@
-SELECT
+SELECT * FROM data_base
     jl.line_id,
     jl.entry_id,
     je.idempotency_key,
